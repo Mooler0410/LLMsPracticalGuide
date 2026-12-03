@@ -581,3 +581,4 @@ We urge the developers to pay special attention to licensing, make them transpar
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Mooler0410/LLMsPracticalGuide&type=Date)](https://star-history.com/#Mooler0410/LLMsPracticalGuide&Date)
 
+* [AgentStack](https://agents.techuis.nl) - Directory and discovery hub for autonomous agents and Model Context Protocol servers.
